@@ -1,8 +1,10 @@
-# Go&Ca Studio
+# Go&Ca Studio websites
 
-Website for Go&Ca Studio games: https://gocastudios.github.io
+https://gocastudios.github.io
 
-- `privacy.html`: Toilet Hero privacy policy (8 languages)
-- `app-ads.txt`: AdMob authorized sellers
-- `petalight/privacy.html`: Petalight privacy policy (EN, TR)
-- `petalight/press/`: Petalight store screenshots and icon
+- `index.html`: Tangent: Orbit Jump website (the App Store "Developer Website" / Marketing URL for Tangent)
+- `tangent/privacy.html`: Tangent privacy policy
+- `toilet-hero/index.html`: Toilet Hero website (https://gocastudios.github.io/toilet-hero/)
+- `privacy.html`, `delete-data.html`: Toilet Hero privacy policy and data deletion (URLs used in the stores, keep them)
+- `petalight/index.html`: Petalight "coming soon" page; `petalight/privacy.html`: Petalight privacy policy
+- `app-ads.txt`: AdMob authorized sellers. Must stay at the site root for all apps.
